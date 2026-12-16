@@ -30,10 +30,6 @@ h1 {
     font-size: clamp(var(--font-size-3xl), 4vw, var(--font-size-4xl));
 }
 
-h3 {
-    margin-top: var(--spacing-md);
-}
-
 a {
     color: var(--color-link);
     text-underline-offset: var(--text-underline-offset);
@@ -62,12 +58,22 @@ a:focus-visible {
     text-decoration: none;
 }
 
+.links {
+    margin: var(--spacing-md) 0 0;
+}
+
 .hero-container {
-    padding-block: var(--spacing-lg);
+    padding-block: var(--spacing-lg) 0;
+    padding-inline: var(--spacing-lg);
 }
 
 .hero-container h1 {
     margin-bottom: var(--spacing-md);
+}
+
+.hero-container p {
+    max-width: 60rem;
+    text-wrap: pretty;
 }
 
 .divider {
@@ -77,6 +83,7 @@ a:focus-visible {
     height: 64px;
     background-size: auto 64px;
     padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
 }
 
 .section {
@@ -115,8 +122,23 @@ a:focus-visible {
     background-color: var(--color-surface);
     padding-block: var(--spacing-sm);
     text-align: center;
+    min-height: 100vh;
 }
 
-.intro {
-    max-width: 40rem;
+.entry {
+    padding-left: var(--spacing-md);
+    border-left:2px solid var(--color-decorative-4);
+}
+
+.entry + .entry {
+    margin-top: var(--spacing-lg);
+}
+
+.entry > p {
+    margin: var(--spacing-sm) 0 0;
+    max-width: 60rem;
+}
+
+.section h2 {
+    margin-bottom: var(--spacing-md);
 }
