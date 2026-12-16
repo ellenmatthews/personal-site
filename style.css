@@ -99,6 +99,7 @@ a:focus-visible {
     font-style: italic;
     color: var(--color-text-accent-2);
     white-space: nowrap;
+    margin: 0;
 }
 
 
