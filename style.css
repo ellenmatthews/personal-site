@@ -62,3 +62,10 @@ a:focus-visible {
 .hero-container h1 {
     margin-bottom: var(--spacing-lg);
 }
+
+.divider {
+    height: 32px;
+    background-image: url("images/divider.svg");
+    background-repeat: repeat-x;
+    background-position: center;
+}
