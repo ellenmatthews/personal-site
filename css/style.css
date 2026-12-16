@@ -78,7 +78,7 @@ a:focus-visible {
 }
 
 .divider {
-    background-image: url("images/divider.svg");
+    background-image: url("/images/divider.svg");
     background-repeat: repeat-x;
     background-position: center;
     height: 64px;
