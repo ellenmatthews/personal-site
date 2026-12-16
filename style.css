@@ -1,10 +1,16 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 body { 
-    margin: 0;
+    margin: 0 auto;
     background-color: var(--color-background);
     color: var(--color-text-body);
     font-family: var(--font-body);
     font-size: var(--font-size-xl);
     line-height: var(--line-height-body);
+    max-width: var(--container-width);
+    padding-inline: var(--spacing-md);
 }
 
 h1, h2, h3 {
@@ -20,6 +26,10 @@ h1 {
     font-size: clamp(var(--font-size-3xl), 4vw, var(--font-size-4xl));
 }
 
+h3 {
+    margin-top: var(--spacing-md);
+}
+
 a {
     color: var(--color-link);
     text-underline-offset: var(--text-underline-offset);
@@ -32,13 +42,6 @@ a:hover {
 a:focus-visible {
     outline: 2px solid var(--color-link-hover);
     outline-offset: 4px;
-}
-
-.container, .hero-container {
-    width: 100%;
-    max-width: var(--container-width);
-    margin-inline: auto;
-    padding-inline: clamp(var(--spacing-md), 5vw, var(--spacing-xl));
 }
 
 .nav-links, .links {
@@ -56,16 +59,51 @@ a:focus-visible {
 }
 
 .hero-container {
-    padding-block: var(--spacing-2xl);
+    padding-block: var(--spacing-lg);
 }
 
 .hero-container h1 {
-    margin-bottom: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
 }
 
 .divider {
-    height: 32px;
     background-image: url("images/divider.svg");
     background-repeat: repeat-x;
     background-position: center;
+    height: 64px;
+    background-size: auto 64px;
+    padding: var(--spacing-lg);
+}
+
+.section {
+    padding: var(--spacing-lg);
+    background-color: var(--color-surface);
+    border-radius: var(--radius);
+    margin-block: var(--spacing-md);
+}
+
+.date {
+    font-size: var(--font-size-base);
+    font-style: italic;
+    color: var(--color-text-accent-2);
+    margin-top: var(--spacing-xs);
+    white-space: nowrap;
+}
+
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--spacing-xs);
+    flex-direction: column;
+}
+
+@media (min-width: 40rem) {
+    .entry-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: var(--spacing-md);
+    }
 }
