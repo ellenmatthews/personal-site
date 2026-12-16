@@ -3,13 +3,17 @@
 }
 
 body { 
-    margin: 0 auto;
+    margin: 0;
     background-color: var(--color-background);
     color: var(--color-text-body);
     font-family: var(--font-body);
     font-size: var(--font-size-xl);
     line-height: var(--line-height-body);
+}
+
+.container {
     max-width: var(--container-width);
+    margin-inline: auto;
     padding-inline: var(--spacing-md);
 }
 
@@ -106,4 +110,10 @@ a:focus-visible {
         align-items: baseline;
         gap: var(--spacing-md);
     }
+}
+
+.footer {
+    background-color: var(--color-surface);
+    padding-block: var(--spacing-sm);
+    text-align: center;
 }
