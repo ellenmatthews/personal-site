@@ -90,7 +90,6 @@ a:focus-visible {
     font-size: var(--font-size-base);
     font-style: italic;
     color: var(--color-text-accent-2);
-    margin-top: var(--spacing-xs);
     white-space: nowrap;
 }
 
@@ -116,4 +115,8 @@ a:focus-visible {
     background-color: var(--color-surface);
     padding-block: var(--spacing-sm);
     text-align: center;
+}
+
+.intro {
+    max-width: 40rem;
 }
